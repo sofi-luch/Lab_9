@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="L9_Introduction to Classes/L9_Introduction to Classes.vcxproj" />
+</Solution>
